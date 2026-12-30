@@ -1,68 +1,63 @@
 # 🐞 Python Code Bug Detector
 
-\<p align="center">   \<img src="screenshots/dashboard.png" width="900" alt="Python Code Bug Detector Dashboard"> \</p>
+\<p align="center">   \<img src="screenshots/dashboard.png" width="900" alt="Python Bug Detector Dashboard"> \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)">   \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)">   \<img src="[https://img.shields.io/badge/Machine%20Learning-Random%20Forest-green?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-Random%20Forest-green?style=for-the-badge)">   \<img src="[https://img.shields.io/badge/Status-Active-success?style=for-the-badge](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)"> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Streamlit">   \<img src="[https://img.shields.io/badge/Machine%20Learning-Random%20Forest-green?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-Random%20Forest-green?style=for-the-badge)" alt="Machine Learning">   \<img src="[https://img.shields.io/badge/Status-Active-success?style=for-the-badge](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)" alt="Status"> \</p>
 
 ## 📌 About The Project
 
-**Python Code Bug Detector** is an intelligent Python code analysis application designed to identify potential programming errors, predict bug risks, and provide useful fix suggestions.
+Python Code Bug Detector is an intelligent Python code analysis application designed to identify potential programming errors, predict bug risks, and provide useful fix suggestions.
 
-This project combines Python-based static code analysis and Machine Learning techniques to help developers understand code quality and identify possible issues through an interactive Streamlit dashboard.
+It combines static code analysis and Machine Learning techniques through an interactive Streamlit dashboard.
 
 ## ✨ Key Features
 
-- 🐛 **Automatic Bug Detection** – Identify potential coding issues.
-- 🧠 **Machine Learning Prediction** – Predict possible bug risks using Random Forest.
-- ⚠️ **Risk Analysis** – Analyze potential code risks.
-- 🛠️ **Fix Suggestions** – Display useful suggestions for detected issues.
-- 📊 **Interactive Dashboard** – Visualize code analysis results.
-- 📂 **Python File Upload** – Upload Python files for analysis.
-- 💻 **Code Analysis** – Analyze Python source code.
-- 📥 **Report Export** – Export analysis results.
+- 🐛 Automatic Bug Detection
+- 🧠 Machine Learning Prediction
+- ⚠️ Bug Risk Analysis
+- 🛠️ Fix Suggestions
+- 📊 Interactive Dashboard
+- 📂 Python File Upload
+- 📥 Analysis Report Export
 
 ## 🛠️ Technologies Used
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,sklearn,streamlit,numpy,pandas](https://skillicons.dev/icons?i=python,sklearn,streamlit,numpy,pandas)" /> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,streamlit,numpy,pandas](https://skillicons.dev/icons?i=python,streamlit,numpy,pandas)" alt="Technologies">
+\</p>
 
 - Python
 - Streamlit
 - Scikit-learn
-- Pandas
-- NumPy
+- Pandas & NumPy
 - Joblib
 - Plotly
 
 ## ⚙️ Project Workflow
 
-1. Upload a Python file or enter source code.
-2. Analyze the submitted Python code.
-3. Detect supported coding issues.
-4. Extract code features for Machine Learning.
-5. Predict potential bug risk.
-6. Display analysis results and fix suggestions.
+1. Upload Python code.
+2. Analyze the source code.
+3. Detect potential coding issues.
+4. Extract code features.
+5. Predict bug risks using Machine Learning.
+6. Display results and fix suggestions.
 
 ## 🚀 Installation & Setup
 
-**1. Clone Repository**
+**Clone Repository**
 
 ```bash
 git clone https://github.com/Sethupathy11/PYTHON_code_Bug-detector.git
-```
-
-**2. Open Project Folder**
-
-```bash
 cd PYTHON_code_Bug-detector
 ```
 
-**3. Install Dependencies**
+**Install Dependencies**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-**4. Run Application**
+**Run Application**
 
 ```bash
 streamlit run app.py
@@ -72,7 +67,6 @@ streamlit run app.py
 
 ```text
 PYTHON_code_Bug-detector/
-│
 ├── dataset/
 ├── app.py
 ├── bug_detector.py
@@ -82,27 +76,16 @@ PYTHON_code_Bug-detector/
 └── README.md
 ```
 
-## 🎯 Project Objective
-
-- Improve Python code quality.
-- Identify potential programming mistakes.
-- Apply Machine Learning to bug-risk prediction.
-- Provide understandable bug analysis.
-- Help developers write better Python code.
-
 ## 🔮 Future Enhancements
 
-- Advanced bug detection.
-- Automated code correction.
-- Support for additional programming languages.
-- Improved Machine Learning models.
-- Detailed code quality reports.
+- Advanced Bug Detection
+- Automated Code Correction
+- Additional Programming Language Support
+- Improved ML Models
 
 ## 👨‍💻 Developer
 
-**Sethupathy**
-
-🎓 B.Voc Data Science
+**Sethupathy** | B.Voc Data Science
 
 - GitHub: [Sethupathy11](https://github.com/Sethupathy11)
 - LinkedIn: [Sethupathy](https://linkedin.com/in/sethupathy11)
@@ -114,5 +97,5 @@ PYTHON_code_Bug-detector/
 \</p>
 
 \<p align="center">
-&#x20; ⭐ If you find this project useful, don't forget to star this repository!
+&#x20; ⭐ Don't forget to star this repository!
 \</p>
