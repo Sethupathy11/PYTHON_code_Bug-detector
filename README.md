@@ -2,7 +2,12 @@
 
 \<p align="center">   \<img src="screenshots/dashboard.png" width="900" alt="Python Bug Detector Dashboard"> \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Streamlit">   \<img src="[https://img.shields.io/badge/Machine%20Learning-Random%20Forest-green?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-Random%20Forest-green?style=for-the-badge)" alt="Machine Learning">   \<img src="[https://img.shields.io/badge/Status-Active-success?style=for-the-badge](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)" alt="Status"> \</p>
+\### 🚀 AI-Powered Python Bug Detection & Code Analysis
+
+\<p> \<img src="[https://img.shields.io/badge/PYTHON-3.X-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/PYTHON-3.X-blue?style=for-the-badge\&logo=python\&logoColor=white)"> \<img src="[https://img.shields.io/badge/STREAMLIT-WEB_APP-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/STREAMLIT-WEB_APP-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)"> \<img src="[https://img.shields.io/badge/MACHINE_LEARNING-AI-800080?style=for-the-badge](https://img.shields.io/badge/MACHINE_LEARNING-AI-800080?style=for-the-badge)"> \</p> \<p> \<img src="[https://img.shields.io/badge/BUG_DETECTION-AUTOMATED-red?style=for-the-badge](https://img.shields.io/badge/BUG_DETECTION-AUTOMATED-red?style=for-the-badge)"> \<img src="[https://img.shields.io/badge/SCIKIT--LEARN-ML-orange?style=for-the-badge&logo=scikitlearn](https://img.shields.io/badge/SCIKIT--LEARN-ML-orange?style=for-the-badge\&logo=scikitlearn)"> \<img src="[https://img.shields.io/badge/DATA_ANALYSIS-PANDAS-yellow?style=for-the-badge&logo=pandas](https://img.shields.io/badge/DATA_ANALYSIS-PANDAS-yellow?style=for-the-badge\&logo=pandas)"> \</p> \<p> 🎯 Detect Bugs. 🧠 Predict Risks. 🛠️ Suggest Fixes. \</p>
+
+---
+
 
 ## 📌 About The Project
 
